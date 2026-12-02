@@ -130,6 +130,42 @@ javascript-interview-preparation/
 - Generated employee salary summaries using map().
 - Tested array transformations without modifying the original dataset.
 
+  ### Day 05 – DOM Manipulation, Events and Browser Fundamentals
+
+**Concepts Covered:**
+- DOM selection and manipulation
+- querySelector() and querySelectorAll()
+- Event listeners
+- Event bubbling and event delegation
+- Form submission and preventDefault()
+- Input values and validation
+- localStorage
+- JSON.stringify() and JSON.parse()
+- Browser storage error handling
+
+**New Functionalities:**
+- Created a Task Management application using vanilla JavaScript.
+- Implemented task creation.
+- Implemented task completion and undo functionality.
+- Implemented task deletion.
+- Implemented dynamic task rendering.
+- Implemented total, completed and pending task counters.
+- Integrated localStorage for data persistence.
+- Implemented data restoration after browser refresh.
+- Separated data operations, storage management and DOM rendering.
+- Used event delegation for dynamically generated task buttons.
+- Used immutable state updates and safe DOM manipulation.
+
+**Project Structure:**
+- index.html
+- style.css
+- taskStorage.js
+- taskApp.js
+
+**Deliverable:** Task Management Application with localStorage Persistence.
+
+**Testing:** Verified task creation, completion, deletion, input validation, persistence and restoration after browser refresh.
+
 **Deliverable:** Employee Data Transformation Exercise.
 
 **Testing:** Tested 10 employee data operations using Node.js.
