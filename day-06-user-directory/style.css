@@ -1,0 +1,88 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f6fb;
+    color: #252525;
+}
+
+.container {
+    max-width: 1100px;
+    margin: 50px auto;
+    padding: 20px;
+}
+
+.header {
+    margin-bottom: 30px;
+}
+
+.header h1 {
+    font-size: 32px;
+    margin-bottom: 8px;
+}
+
+.header p {
+    color: #777;
+}
+
+.section-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+#retryBtn {
+    background: #2f2868;
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+#statusMessage {
+    margin-bottom: 20px;
+    color: #555;
+}
+
+.user-list {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.user-card {
+    background: white;
+    padding: 22px;
+    border-radius: 10px;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
+}
+
+.user-card h3 {
+    margin-bottom: 12px;
+    color: #2f2868;
+}
+
+.user-card p {
+    margin-bottom: 8px;
+    font-size: 14px;
+}
+
+.error {
+    color: #c0392b !important;
+}
+
+.success {
+    color: #218838 !important;
+}
+
+@media (max-width: 650px) {
+    .user-list {
+        grid-template-columns: 1fr;
+    }
+}
