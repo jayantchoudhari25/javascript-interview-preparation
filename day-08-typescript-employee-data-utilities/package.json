@@ -1,0 +1,13 @@
+{
+  "name": "day-08-typescript-employee-data-utilities",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "tsx src/main.ts",
+    "build": "tsc"
+  },
+  "devDependencies": {
+    "typescript": "^5.0.0",
+    "tsx": "^4.0.0"
+  }
+}

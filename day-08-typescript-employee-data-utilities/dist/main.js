@@ -1,0 +1,11 @@
+"use strict";
+Object.defineProperty(exports, "__esModule", { value: true });
+const employeeUtils_1 = require("./utils/employeeUtils");
+const employees_1 = require("./data/employees");
+(0, employeeUtils_1.searchEmployees)("Jay");
+const result = (0, employeeUtils_1.getEmployeesByDepartment)(employees_1.employees, 2);
+console.log(result);
+const totalEmployeeSalary = (0, employeeUtils_1.calculateTotalSalary)(employees_1.employees);
+console.log("Total salary of employee is : " + totalEmployeeSalary);
+const highestSalary = (0, employeeUtils_1.getHighestPaidEmployee)(employees_1.employees);
+console.log("Highest Salary:", highestSalary);
